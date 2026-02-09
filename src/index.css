@@ -1,0 +1,14 @@
+html, body{ 
+  background: linear-gradient(rgb(255, 255, 255),rgb(172, 172, 255));
+  margin: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 10pt;
+  color: rgb(43, 41, 41);
+}
+#root{
+  height: 100%;
+}
+:focus{
+  outline: none;
+}
